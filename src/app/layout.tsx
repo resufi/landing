@@ -16,9 +16,10 @@ export const metadata: Metadata = {
 	description: DESCRIPTION,
 	icons: {
 		icon: [
-			{ url: asset("/icon-1024.png"), sizes: "1024x1024", type: "image/png" },
+			{ url: asset("/favicon.ico"), sizes: "any" },
+			{ url: asset("/favicon.svg"), type: "image/svg+xml" },
 		],
-		apple: asset("/icon-1024.png"),
+		apple: asset("/apple-touch-icon.png"),
 	},
 
 	openGraph: {
