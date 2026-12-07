@@ -1,4 +1,4 @@
-export const APP_URL = "https://resufi.github.io/fe/";
+export const APP_URL = "https://app.resu.finance";
 export const GITHUB_URL = "https://github.com/resufi";
 
 export const TAGLINE = "Resu — choose your risk on any asset";
