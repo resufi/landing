@@ -1,0 +1,20 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "landing",
+	"compatibility_date": "2026-12-03",
+	"observability": {
+		"enabled": true
+	},
+
+	// The landing is a static export: `next build` with `output: "export"` writes
+	// `out/`, and there is no server runtime to bundle. Deploying those files as
+	// Worker assets keeps it a purely static site.
+	//
+	// Without this file Cloudflare detects Next.js and runs the OpenNext adapter,
+	// which expects `.next/standalone` — a directory a static export never
+	// creates — and the build fails with ENOENT on `pages-manifest.json`.
+	"assets": {
+		"directory": "./out",
+		"not_found_handling": "404-page"
+	}
+}
