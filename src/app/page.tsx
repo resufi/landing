@@ -1,3 +1,4 @@
+import { Analytics } from "@/components/analytics";
 import { Intro } from "@/components/intro/Intro";
 import { Footer } from "@/components/layout/Footer";
 import { MotionRuntime } from "@/components/motion/MotionRuntime";
@@ -27,6 +28,7 @@ export default function Page() {
 			</main>
 
 			<MotionRuntime />
+			<Analytics />
 		</>
 	);
 }

@@ -1,4 +1,6 @@
 export const APP_URL = "https://app.resu.finance";
+/** Mixpanel project token (public by design: it ships in the page). EU region. */
+export const MIXPANEL_TOKEN = "ca2dfe38c80b5aabe5abfae773fed336";
 export const GITHUB_URL = "https://github.com/resufi";
 export const X_URL = "https://x.com/ResuProtocol";
 export const TELEGRAM_URL = "https://t.me/Resu_Protocol";
