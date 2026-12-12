@@ -22,11 +22,11 @@ const EMPTY: OnchainStats = {
 
 const NAV_SELECTOR = "0xc1590cd7";
 const EVM_VAULTS: { rpc: string; vault: string }[] = [
-	{ rpc: "https://rpc.hyperliquid.xyz/evm", vault: "0x53F7e94a0edd3CFb958332842ec1fEce566f941d" }, // HLP
-	{ rpc: "https://rpc.mainnet.chain.robinhood.com", vault: "0x5285F357Eb16E6fd40ba73fCA4F37776A3A5d129" }, // SPY
-	{ rpc: "https://arb1.arbitrum.io/rpc", vault: "0x8a8CB825f4CCd2e93604e828f62C3ce3f5C8F464" }, // WETH
-	{ rpc: "https://mainnet.base.org", vault: "0x80669f196620597AC5740416CB85754761Ccb786" }, // MSFT
-	{ rpc: "https://mainnet.base.org", vault: "0xb555F9D5eF631868cF070Fe3466765E26502693A" }, // NVDA
+	{ rpc: "https://rpc.hyperliquid.xyz/evm", vault: "0xa71B73207fB0B76d37413E7F3420AeFAaf22b264" }, // HLP
+	{ rpc: "https://rpc.mainnet.chain.robinhood.com", vault: "0xa639fB9C115E0C7f71119137e69080B6472526F9" }, // SPY
+	{ rpc: "https://arb1.arbitrum.io/rpc", vault: "0xE078943a7C021b5d9ADCD94F2bC3A52C8fa26FE6" }, // WETH
+	{ rpc: "https://mainnet.base.org", vault: "0xbdE9A67503AbF98cE4ac27383fD73487A2e00158" }, // MSFT
+	{ rpc: "https://mainnet.base.org", vault: "0x2D5cf1c6337443AAAa349119A2FAA9e719f566E3" }, // NVDA
 ];
 
 const STABLE_VAULT = "EQC-EijLoFEAy-pMuvxjlRtQ4yqmKO62ZnptY0J3VvAgVwdE";

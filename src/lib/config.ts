@@ -1,5 +1,8 @@
 export const APP_URL = "https://app.resu.finance";
 export const GITHUB_URL = "https://github.com/resufi";
+export const X_URL = "https://x.com/ResuProtocol";
+export const TELEGRAM_URL = "https://t.me/Resu_Protocol";
+export const DEFILLAMA_URL = "https://defillama.com/protocol/resu";
 
 export const TAGLINE = "Resu — choose your risk on any asset";
 

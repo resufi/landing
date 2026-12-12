@@ -4,34 +4,76 @@
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	padding: 28px 46px 34px;
+	gap: 24px;
+	padding: 26px 46px;
 	border-top: 1px solid var(--line);
-	font-size: 15px;
-	color: var(--muted);
 	background: var(--ivory);
 }
 
-.link {
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	color: var(--ink);
+	text-decoration: none;
+}
+
+.mark {
+	display: block;
+	width: 22px;
+	height: 22px;
+	object-fit: contain;
+}
+
+.wordmark {
+	font-size: 17px;
+	font-weight: 600;
+	letter-spacing: -0.015em;
+	transition: opacity 0.2s ease;
+}
+
+.social {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border: 1px solid transparent;
+	border-radius: 50%;
 	color: var(--muted);
 	text-decoration: none;
-	margin-left: 26px;
-	transition: color 0.2s ease;
+	transition:
+		color 0.2s ease,
+		border-color 0.2s ease,
+		background 0.2s ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
-	.link:hover {
+	.brand:hover .wordmark {
+		opacity: 0.75;
+	}
+
+	.icon:hover {
 		color: var(--ink);
+		border-color: var(--line);
+		background: var(--bg);
 	}
 }
 
 @media (max-width: 860px) {
 	.footer {
 		flex-direction: column;
-		gap: 12px;
+		gap: 14px;
 		padding: 24px 22px;
 	}
 
-	.link:first-child {
-		margin-left: 0;
+	.social {
+		gap: 2px;
 	}
 }
